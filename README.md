@@ -45,9 +45,7 @@ frontend/
 - `/book` Create a booking
 - `/me` My bookings (requires auth)
 
-## Frontend Features (40)
 
-### Group 1 (1-20)
 1. Dark Mode
 2. Loading Skeleton
 3. Infinite Scroll
@@ -68,8 +66,6 @@ frontend/
 18. Map Integration
 19. Responsive Design
 20. Animations
-
-### Group 2 (21-40)
 21. Logout Confirmation
 22. Password Strength
 23. Terms & Conditions
